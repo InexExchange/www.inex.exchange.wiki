@@ -1,7 +1,7 @@
 Welcome to the www.inex.exchange wiki!
 # Public Rest API for Broker (2019-06-17)
 
-****### $HOST = www.inex.exchange****
+****$HOST = www.inex.exchange****
 
 ## General API Information
 
